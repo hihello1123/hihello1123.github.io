@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="손용휘의 CRT 터미널형 개발자 포트폴리오. AI와 자동화 프로젝트를 명령어로 탐색합니다."
+    >
+    <title>손용휘 | CRT Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="desk" aria-label="손용휘 CRT 터미널 포트폴리오">
+      <div class="lamp-glow" aria-hidden="true"></div>
+
+      <section class="workstation" aria-label="CRT 모니터 작업대">
+        <div class="monitor-shell">
+          <div class="monitor-top">
+            <span class="brand">SON-YH 16</span>
+            <span class="power-light" aria-hidden="true"></span>
+          </div>
+
+          <div class="screen-bezel">
+            <div class="screen" id="screen">
+              <div class="scanlines" aria-hidden="true"></div>
+              <div class="terminal" aria-live="polite">
+                <div id="terminal-output" class="terminal-output"></div>
+                <form id="terminal-form" class="terminal-form" autocomplete="off">
+                  <label class="prompt-label" for="terminal-input">hihello1123@portfolio:~$</label>
+                  <input
+                    id="terminal-input"
+                    class="terminal-input"
+                    name="command"
+                    type="text"
+                    spellcheck="false"
+                    autocomplete="off"
+                    aria-label="포트폴리오 명령어 입력"
+                    autofocus
+                  >
+                </form>
+              </div>
+            </div>
+            <aside class="post-it" aria-label="고정 연락처">
+              <strong>email</strong>
+              <a href="mailto:hihello1123@naver.com">hihello1123@naver.com</a>
+            </aside>
+          </div>
+
+          <div class="monitor-base">
+            <div class="base-neck" aria-hidden="true"></div>
+            <div class="base-foot" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="desk-surface">
+          <div class="keyboard-area" id="keyboard-area" aria-hidden="true">
+            <div class="hand hand-left">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="keyboard">
+              <div class="key-row">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="key-row">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="key-row">
+                <span></span><span></span><span class="space-key"></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="hand hand-right">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
